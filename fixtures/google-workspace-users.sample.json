@@ -1,0 +1,158 @@
+{
+  "_comment": "Synthetic Admin SDK users.list response. IDs use the zzz_TEST_ prefix.",
+  "kind": "admin#directory#users",
+  "users": [
+    {
+      "id": "zzz_TEST_g001",
+      "primaryEmail": "sam.carter@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G001"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [
+        "sam@send.example.org"
+      ],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g002",
+      "primaryEmail": "lee.morgan@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G002"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [
+        "lee.m@send.example.org"
+      ],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g003",
+      "primaryEmail": "jo.rivera@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G003"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [
+        "jo@send.example.org",
+        "jo.sales@send.example.org"
+      ],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g004",
+      "primaryEmail": "kim.nguyen@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G004"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g005",
+      "primaryEmail": "pat.ellis@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G005"
+      },
+      "suspended": true,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [
+        "pat@send.example.org"
+      ],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g006",
+      "primaryEmail": "ceo@example.com",
+      "name": {
+        "fullName": "zzz_TEST User G006"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g007",
+      "primaryEmail": "billing@example.com",
+      "name": {
+        "fullName": "zzz_TEST User G007"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g008",
+      "primaryEmail": "admin.root@example.com",
+      "name": {
+        "fullName": "zzz_TEST User G008"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": true,
+      "isMailboxSetup": true,
+      "aliases": [],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g009",
+      "primaryEmail": "plus.tester@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G009"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g010",
+      "primaryEmail": "quinn.baker@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G010"
+      },
+      "suspended": false,
+      "archived": true,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [],
+      "nonEditableAliases": []
+    },
+    {
+      "id": "zzz_TEST_g011",
+      "primaryEmail": "casey.lin@send.example.org",
+      "name": {
+        "fullName": "zzz_TEST User G011"
+      },
+      "suspended": false,
+      "archived": false,
+      "isAdmin": false,
+      "isMailboxSetup": true,
+      "aliases": [],
+      "nonEditableAliases": []
+    }
+  ]
+}

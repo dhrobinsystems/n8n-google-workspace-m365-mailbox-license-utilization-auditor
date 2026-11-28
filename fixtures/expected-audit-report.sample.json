@@ -1,0 +1,240 @@
+{
+  "generated_at": "2026-01-01T00:00:00.000Z",
+  "mode": {
+    "dry_run": true,
+    "sandbox": true,
+    "data_source": "fixture"
+  },
+  "pricing": {
+    "currency": "USD",
+    "google_workspace_seat_monthly": 7.2,
+    "m365_seat_monthly": 6
+  },
+  "counts": {
+    "google_users": 11,
+    "google_seats": 9,
+    "google_seats_in_use": 3,
+    "google_suspended_users": 1,
+    "google_archived_users": 1,
+    "m365_users": 7,
+    "m365_seats": 5,
+    "m365_seats_in_use": 2,
+    "m365_disabled_users": 1,
+    "m365_unlicensed_users": 1,
+    "m365_guests_skipped": 1,
+    "sequencer_mailboxes": 12,
+    "smartlead_mailboxes": 7,
+    "instantly_mailboxes": 5,
+    "sequencer_mailboxes_active": 10,
+    "unused_paid_seats": 5,
+    "unused_paid_seats_google": 3,
+    "unused_paid_seats_m365": 2,
+    "orphaned_sequencer_mailboxes": 4,
+    "orphaned_aliases": 5,
+    "protected_excluded": 4,
+    "out_of_scope_sequencer_mailboxes": 1
+  },
+  "utilization": {
+    "google_percent": 33.3,
+    "m365_percent": 40
+  },
+  "waste": {
+    "currency": "USD",
+    "monthly": 33.6,
+    "annual": 403.2,
+    "by_provider": {
+      "google": {
+        "unused_seats": 3,
+        "monthly": 21.6,
+        "annual": 259.2
+      },
+      "m365": {
+        "unused_seats": 2,
+        "monthly": 12,
+        "annual": 144
+      }
+    }
+  },
+  "findings": {
+    "unused_paid_seats": [
+      {
+        "category": "unused_paid_seat",
+        "provider": "google",
+        "account_id": "zzz_TEST_g011",
+        "address": "casey.lin@send.example.org",
+        "aliases": [],
+        "reason": "not_in_sequencer",
+        "sequencer_matches": [],
+        "monthly_cost": 7.2
+      },
+      {
+        "category": "unused_paid_seat",
+        "provider": "google",
+        "account_id": "zzz_TEST_g003",
+        "address": "jo.rivera@send.example.org",
+        "aliases": [
+          "jo.sales@send.example.org",
+          "jo@send.example.org"
+        ],
+        "reason": "not_in_sequencer",
+        "sequencer_matches": [],
+        "monthly_cost": 7.2
+      },
+      {
+        "category": "unused_paid_seat",
+        "provider": "google",
+        "account_id": "zzz_TEST_g004",
+        "address": "kim.nguyen@send.example.org",
+        "aliases": [],
+        "reason": "sequencer_mailbox_inactive",
+        "sequencer_matches": [
+          {
+            "platform": "smartlead",
+            "status": "error"
+          }
+        ],
+        "monthly_cost": 7.2
+      },
+      {
+        "category": "unused_paid_seat",
+        "provider": "m365",
+        "account_id": "zzz_TEST_m006",
+        "address": "drew.young@outbound.example.net",
+        "aliases": [],
+        "reason": "not_in_sequencer",
+        "sequencer_matches": [],
+        "monthly_cost": 6
+      },
+      {
+        "category": "unused_paid_seat",
+        "provider": "m365",
+        "account_id": "zzz_TEST_m002",
+        "address": "robin.shah@outbound.example.net",
+        "aliases": [
+          "rshah@outbound.example.net"
+        ],
+        "reason": "not_in_sequencer",
+        "sequencer_matches": [],
+        "monthly_cost": 6
+      }
+    ],
+    "orphaned_sequencer_mailboxes": [
+      {
+        "category": "orphaned_sequencer_mailbox",
+        "platform": "instantly",
+        "mailbox_id": "jamie.fox@outbound.example.net",
+        "address": "jamie.fox@outbound.example.net",
+        "reason": "directory_user_unlicensed",
+        "platform_status": "active",
+        "directory_provider": "m365",
+        "directory_address": "jamie.fox@outbound.example.net"
+      },
+      {
+        "category": "orphaned_sequencer_mailbox",
+        "platform": "smartlead",
+        "mailbox_id": "zzz_TEST_sl_006",
+        "address": "ghost.sender@send.example.org",
+        "reason": "not_found_in_directory",
+        "platform_status": "active",
+        "directory_provider": "",
+        "directory_address": ""
+      },
+      {
+        "category": "orphaned_sequencer_mailbox",
+        "platform": "smartlead",
+        "mailbox_id": "zzz_TEST_sl_003",
+        "address": "pat.ellis@send.example.org",
+        "reason": "directory_user_suspended",
+        "platform_status": "active",
+        "directory_provider": "google",
+        "directory_address": "pat.ellis@send.example.org"
+      },
+      {
+        "category": "orphaned_sequencer_mailbox",
+        "platform": "smartlead",
+        "mailbox_id": "zzz_TEST_sl_004",
+        "address": "taylor.reed@outbound.example.net",
+        "reason": "directory_user_disabled",
+        "platform_status": "active",
+        "directory_provider": "m365",
+        "directory_address": "taylor.reed@outbound.example.net"
+      }
+    ],
+    "orphaned_aliases": [
+      {
+        "category": "orphaned_alias",
+        "provider": "google",
+        "alias": "jo.sales@send.example.org",
+        "primary_address": "jo.rivera@send.example.org",
+        "reason": "unused_seat",
+        "in_sequencer": false
+      },
+      {
+        "category": "orphaned_alias",
+        "provider": "google",
+        "alias": "jo@send.example.org",
+        "primary_address": "jo.rivera@send.example.org",
+        "reason": "unused_seat",
+        "in_sequencer": false
+      },
+      {
+        "category": "orphaned_alias",
+        "provider": "google",
+        "alias": "pat@send.example.org",
+        "primary_address": "pat.ellis@send.example.org",
+        "reason": "deprovisioned_seat",
+        "in_sequencer": false
+      },
+      {
+        "category": "orphaned_alias",
+        "provider": "m365",
+        "alias": "rshah@outbound.example.net",
+        "primary_address": "robin.shah@outbound.example.net",
+        "reason": "unused_seat",
+        "in_sequencer": false
+      },
+      {
+        "category": "orphaned_alias",
+        "provider": "m365",
+        "alias": "t.reed@outbound.example.net",
+        "primary_address": "taylor.reed@outbound.example.net",
+        "reason": "deprovisioned_seat",
+        "in_sequencer": false
+      }
+    ]
+  },
+  "protected_excluded": [
+    {
+      "provider": "google",
+      "address": "admin.root@example.com",
+      "protected_by": "google_admin",
+      "reason": "not_in_sequencer"
+    },
+    {
+      "provider": "google",
+      "address": "billing@example.com",
+      "protected_by": "address",
+      "reason": "not_in_sequencer"
+    },
+    {
+      "provider": "google",
+      "address": "ceo@example.com",
+      "protected_by": "address",
+      "reason": "not_in_sequencer"
+    },
+    {
+      "provider": "m365",
+      "address": "accounts@outbound.example.net",
+      "protected_by": "pattern",
+      "reason": "not_in_sequencer"
+    }
+  ],
+  "out_of_scope_mailboxes": [
+    {
+      "platform": "smartlead",
+      "address": "warm@relay.example.net",
+      "platform_status": "active"
+    }
+  ],
+  "warnings": []
+}

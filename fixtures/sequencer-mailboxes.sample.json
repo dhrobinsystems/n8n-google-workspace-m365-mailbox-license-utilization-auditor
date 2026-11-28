@@ -1,0 +1,103 @@
+{
+  "_comment": "Synthetic Smartlead and Instantly mailbox lists in the shape returned by each API.",
+  "smartlead": [
+    {
+      "id": "zzz_TEST_sl_001",
+      "from_email": "sam.carter@send.example.org",
+      "from_name": "zzz_TEST Sender S001",
+      "is_smtp_success": true,
+      "is_imap_success": true,
+      "message_per_day": 30,
+      "type": "SMTP"
+    },
+    {
+      "id": "zzz_TEST_sl_002",
+      "from_email": "kim.nguyen@send.example.org",
+      "from_name": "zzz_TEST Sender S002",
+      "is_smtp_success": false,
+      "is_imap_success": true,
+      "message_per_day": 30,
+      "type": "SMTP"
+    },
+    {
+      "id": "zzz_TEST_sl_003",
+      "from_email": "pat.ellis@send.example.org",
+      "from_name": "zzz_TEST Sender S003",
+      "is_smtp_success": true,
+      "is_imap_success": true,
+      "message_per_day": 30,
+      "type": "SMTP"
+    },
+    {
+      "id": "zzz_TEST_sl_004",
+      "from_email": "taylor.reed@outbound.example.net",
+      "from_name": "zzz_TEST Sender S004",
+      "is_smtp_success": true,
+      "is_imap_success": true,
+      "message_per_day": 30,
+      "type": "SMTP"
+    },
+    {
+      "id": "zzz_TEST_sl_005",
+      "from_email": "  Casey.Stone@outbound.example.net ",
+      "from_name": "zzz_TEST Sender S005",
+      "is_smtp_success": true,
+      "is_imap_success": true,
+      "message_per_day": 30,
+      "type": "SMTP"
+    },
+    {
+      "id": "zzz_TEST_sl_006",
+      "from_email": "ghost.sender@send.example.org",
+      "from_name": "zzz_TEST Sender S006",
+      "is_smtp_success": true,
+      "is_imap_success": true,
+      "message_per_day": 30,
+      "type": "SMTP"
+    },
+    {
+      "id": "zzz_TEST_sl_007",
+      "from_email": "warm@relay.example.net",
+      "from_name": "zzz_TEST Sender S007",
+      "is_smtp_success": true,
+      "is_imap_success": true,
+      "message_per_day": 30,
+      "type": "SMTP"
+    }
+  ],
+  "instantly": {
+    "items": [
+      {
+        "id": "lee.m@send.example.org",
+        "email": "lee.m@send.example.org",
+        "status": 1,
+        "warmup_status": 1
+      },
+      {
+        "id": "plus.tester+warmup@send.example.org",
+        "email": "plus.tester+warmup@send.example.org",
+        "status": 1,
+        "warmup_status": 1
+      },
+      {
+        "id": "alex.kim@outbound.example.net",
+        "email": "alex.kim@outbound.example.net",
+        "status": 1,
+        "warmup_status": 1
+      },
+      {
+        "id": "jamie.fox@outbound.example.net",
+        "email": "jamie.fox@outbound.example.net",
+        "status": 1,
+        "warmup_status": 1
+      },
+      {
+        "id": "sam.carter@send.example.org",
+        "email": "sam.carter@send.example.org",
+        "status": 2,
+        "warmup_status": 1
+      }
+    ],
+    "next_starting_after": null
+  }
+}

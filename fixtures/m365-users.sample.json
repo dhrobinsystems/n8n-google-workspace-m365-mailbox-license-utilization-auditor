@@ -1,0 +1,126 @@
+{
+  "_comment": "Synthetic Microsoft Graph /users response. IDs use the zzz_TEST_ prefix.",
+  "value": [
+    {
+      "id": "zzz_TEST_m001",
+      "displayName": "zzz_TEST User M001",
+      "userPrincipalName": "alex.kim@outbound.example.net",
+      "mail": "alex.kim@outbound.example.net",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "zzz_TEST_sku_001"
+        }
+      ],
+      "proxyAddresses": [
+        "SMTP:alex.kim@outbound.example.net",
+        "smtp:alex@outbound.example.net"
+      ]
+    },
+    {
+      "id": "zzz_TEST_m002",
+      "displayName": "zzz_TEST User M002",
+      "userPrincipalName": "robin.shah@outbound.example.net",
+      "mail": "robin.shah@outbound.example.net",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "zzz_TEST_sku_001"
+        }
+      ],
+      "proxyAddresses": [
+        "SMTP:robin.shah@outbound.example.net",
+        "smtp:rshah@outbound.example.net"
+      ]
+    },
+    {
+      "id": "zzz_TEST_m003",
+      "displayName": "zzz_TEST User M003",
+      "userPrincipalName": "taylor.reed@outbound.example.net",
+      "mail": "taylor.reed@outbound.example.net",
+      "userType": "Member",
+      "accountEnabled": false,
+      "assignedLicenses": [
+        {
+          "skuId": "zzz_TEST_sku_001"
+        }
+      ],
+      "proxyAddresses": [
+        "SMTP:taylor.reed@outbound.example.net",
+        "smtp:t.reed@outbound.example.net"
+      ]
+    },
+    {
+      "id": "zzz_TEST_m004",
+      "displayName": "zzz_TEST User M004",
+      "userPrincipalName": "jamie.fox@outbound.example.net",
+      "mail": "jamie.fox@outbound.example.net",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [],
+      "proxyAddresses": [
+        "SMTP:jamie.fox@outbound.example.net"
+      ]
+    },
+    {
+      "id": "zzz_TEST_m005",
+      "displayName": "zzz_TEST User M005",
+      "userPrincipalName": "accounts@outbound.example.net",
+      "mail": "accounts@outbound.example.net",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "zzz_TEST_sku_001"
+        }
+      ],
+      "proxyAddresses": [
+        "SMTP:accounts@outbound.example.net"
+      ]
+    },
+    {
+      "id": "zzz_TEST_m006",
+      "displayName": "zzz_TEST User M006",
+      "userPrincipalName": "drew.young@outbound.example.net",
+      "mail": "drew.young@outbound.example.net",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "zzz_TEST_sku_001"
+        }
+      ],
+      "proxyAddresses": [
+        "SMTP:drew.young@outbound.example.net"
+      ]
+    },
+    {
+      "id": "zzz_TEST_m007",
+      "displayName": "zzz_TEST User M007",
+      "userPrincipalName": "guest.partner_example.com#EXT#@outbound.example.net",
+      "mail": "guest.partner@example.com",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "assignedLicenses": [],
+      "proxyAddresses": []
+    },
+    {
+      "id": "zzz_TEST_m008",
+      "displayName": "zzz_TEST User M008",
+      "userPrincipalName": "Casey.Stone@Outbound.Example.Net",
+      "mail": "Casey.Stone@Outbound.Example.Net",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "zzz_TEST_sku_001"
+        }
+      ],
+      "proxyAddresses": [
+        "SMTP:Casey.Stone@Outbound.Example.Net"
+      ]
+    }
+  ]
+}
