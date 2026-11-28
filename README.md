@@ -12,6 +12,8 @@ The audit never suspends, deletes, or unassigns anything. It only reads.
 
 ## Architecture
 
+![Workflow Overview](./assets/workflow-overview.png)
+
 ```
  Schedule Trigger (weekly) --+
                              +--> Load Config & Fixtures --> Sandbox Mode?
