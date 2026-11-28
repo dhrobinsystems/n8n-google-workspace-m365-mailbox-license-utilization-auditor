@@ -1,0 +1,18 @@
+{
+  "name": "n8n-google-workspace-m365-mailbox-license-utilization-auditor",
+  "version": "1.0.0",
+  "description": "Read-only n8n workflow and Node.js suite that audits Google Workspace and Microsoft 365 sending seats against Smartlead and Instantly mailboxes and estimates unused-seat SaaS waste.",
+  "license": "MIT",
+  "author": "dhRobin Systems",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["n8n", "google-workspace", "microsoft-365", "license-audit", "smartlead", "instantly", "saas-waste"],
+  "scripts": {
+    "test": "node --test",
+    "check:workflow": "node scripts/validate-workflow.js",
+    "build:workflow": "node scripts/build-workflow.js",
+    "audit": "node scripts/run-local.js"
+  }
+}
