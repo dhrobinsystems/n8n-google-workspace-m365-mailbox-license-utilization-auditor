@@ -1,0 +1,6 @@
+{
+  "_comment": "Example inputs only. Replace with your own contracted per-seat prices. Google Workspace Business Starter and Microsoft 365 Business Basic style prices are shown.",
+  "currency": "USD",
+  "google_workspace_seat_monthly": 7.2,
+  "m365_seat_monthly": 6.0
+}

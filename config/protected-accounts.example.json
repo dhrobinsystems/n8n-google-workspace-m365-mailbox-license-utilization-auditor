@@ -1,0 +1,14 @@
+{
+  "_comment": "Seats listed here are never flagged as unused. Add executive, billing, and catch-all mailboxes. Copy to config/protected-accounts.local.json for real data (git ignores it).",
+  "protect_google_admins": true,
+  "protected_addresses": [
+    "ceo@example.com",
+    "cfo@example.com",
+    "billing@example.com",
+    "catchall@example.com",
+    "admin@example.com"
+  ],
+  "protected_patterns": [
+    "^(postmaster|abuse|noreply|no-reply|accounts|billing|finance|payroll|support|info)@"
+  ]
+}
